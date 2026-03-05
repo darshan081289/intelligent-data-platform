@@ -1,0 +1,81 @@
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.so
+.venv/
+venv/
+ENV/
+env/
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+*.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# ── Node / Next.js ───────────────────────────────────────────────────────────
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+
+# ── Environment secrets ──────────────────────────────────────────────────────
+configs/.env
+.env
+.env.local
+.env.*.local
+
+# ── ML artefacts ─────────────────────────────────────────────────────────────
+mlruns/
+mlflow-artefacts/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+models/
+
+# ── Data ─────────────────────────────────────────────────────────────────────
+data/
+*.parquet
+*.arrow
+*.feather
+*.csv
+!tests/fixtures/*.csv
+
+# ── Docker ───────────────────────────────────────────────────────────────────
+.docker/
+
+# ── Terraform ────────────────────────────────────────────────────────────────
+infrastructure/terraform/.terraform/
+infrastructure/terraform/*.tfstate
+infrastructure/terraform/*.tfstate.*
+infrastructure/terraform/.terraform.lock.hcl
+infrastructure/terraform/terraform.tfvars
+
+# ── IDEs ─────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+# ── Database dumps (share separately, not in git) ────────────────────────────
+database-dump.sql
+*.sql.gz
